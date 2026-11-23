@@ -1,3 +1,10 @@
+---
+status: 占用
+updated: 2026-11-23
+ttl: 365d
+tags: [CTF, Web, 请求头伪造, TLS, 解题笔记]
+---
+
 # SYC Secret 解题笔记（DASCTF tcp-ctf2 复刻，原题 BUUCTF Sycsecret）
 
 > 2026-11-23 实测。所有响应都是这台靶机当时给的，不是记忆里的题解。
